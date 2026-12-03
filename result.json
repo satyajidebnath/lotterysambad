@@ -33,25 +33,25 @@
       "label": "Evening",
       "drawTime": "18:00",
       "downloadTime": "18:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "draw": "DN",
-        "filename": "DN021226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN021226.PDF",
+        "filename": "DN031226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN031226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-02/DN/page-1.png",
+            "src": "images/results/2026-12-03/DN/page-1.png",
             "width": 1219,
-            "height": 1651
+            "height": 1691
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "82D",
-          "number": "28590"
+          "series": "84B",
+          "number": "48743"
         },
-        "updatedAt": "2026-12-02T12:42:50.005Z"
+        "updatedAt": "2026-12-03T15:16:23.280Z"
       }
     },
     {
@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-11-29",
+        "date": "2026-12-03",
         "draw": "EN",
-        "filename": "EN291126.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN291126.PDF",
+        "filename": "EN031226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN031226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-11-29/EN/page-1.png",
+            "src": "images/results/2026-12-03/EN/page-1.png",
             "width": 1204,
             "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "91L",
-          "number": "48222"
+          "series": "92E",
+          "number": "39363"
         },
-        "updatedAt": "2026-11-29T16:28:37.678Z"
+        "updatedAt": "2026-12-03T15:16:25.829Z"
       }
     }
   ],
-  "updatedAt": "2026-12-03T09:22:35.677Z"
+  "updatedAt": "2026-12-03T15:16:19.568Z"
 }
