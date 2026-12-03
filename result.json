@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timeZone": "Asia/Kolkata",
   "draws": [
     {
@@ -9,23 +9,23 @@
       "downloadTime": "13:10",
       "status": "ready",
       "result": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "draw": "MN",
-        "filename": "MN021226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN021226.PDF",
+        "filename": "MN031226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN031226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-02/MN/page-1.png",
+            "src": "images/results/2026-12-03/MN/page-1.png",
             "width": 1204,
             "height": 1681
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "37H",
-          "number": "23242"
+          "series": "86H",
+          "number": "57854"
         },
-        "updatedAt": "2026-12-02T11:15:51.269Z"
+        "updatedAt": "2026-12-03T09:22:45.281Z"
       }
     },
     {
@@ -33,7 +33,7 @@
       "label": "Evening",
       "drawTime": "18:00",
       "downloadTime": "18:10",
-      "status": "ready",
+      "status": "scheduled",
       "result": {
         "date": "2026-12-02",
         "draw": "DN",
@@ -81,5 +81,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T12:42:38.006Z"
+  "updatedAt": "2026-12-03T09:22:35.677Z"
 }
