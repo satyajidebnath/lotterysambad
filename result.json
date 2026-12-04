@@ -7,25 +7,25 @@
       "label": "Morning",
       "drawTime": "13:00",
       "downloadTime": "13:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "draw": "MN",
-        "filename": "MN031226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN031226.PDF",
+        "filename": "MN041226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN041226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-03/MN/page-1.png",
-            "width": 1204,
-            "height": 1681
+            "src": "images/results/2026-12-04/MN/page-1.png",
+            "width": 1219,
+            "height": 1660
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "86H",
-          "number": "57854"
+          "series": "95G",
+          "number": "08178"
         },
-        "updatedAt": "2026-12-03T09:22:45.281Z"
+        "updatedAt": "2026-12-04T16:21:40.824Z"
       }
     },
     {
@@ -33,25 +33,25 @@
       "label": "Evening",
       "drawTime": "18:00",
       "downloadTime": "18:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "draw": "DN",
-        "filename": "DN031226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN031226.PDF",
+        "filename": "DN041226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN041226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-03/DN/page-1.png",
+            "src": "images/results/2026-12-04/DN/page-1.png",
             "width": 1219,
-            "height": 1691
+            "height": 1651
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "84B",
-          "number": "48743"
+          "series": "97L",
+          "number": "58001"
         },
-        "updatedAt": "2026-12-03T15:16:23.280Z"
+        "updatedAt": "2026-12-04T16:21:43.495Z"
       }
     },
     {
@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "draw": "EN",
-        "filename": "EN031226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN031226.PDF",
+        "filename": "EN041226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN041226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-03/EN/page-1.png",
+            "src": "images/results/2026-12-04/EN/page-1.png",
             "width": 1204,
             "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "92E",
-          "number": "39363"
+          "series": "68H",
+          "number": "15918"
         },
-        "updatedAt": "2026-12-03T15:16:25.829Z"
+        "updatedAt": "2026-12-04T16:21:46.008Z"
       }
     }
   ],
-  "updatedAt": "2026-12-04T07:13:47.342Z"
+  "updatedAt": "2026-12-04T16:21:36.478Z"
 }
