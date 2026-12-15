@@ -7,25 +7,25 @@
       "label": "Morning",
       "drawTime": "13:00",
       "downloadTime": "13:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-06",
+        "date": "2026-12-15",
         "draw": "MN",
-        "filename": "MN061226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN061226.PDF",
+        "filename": "MN151226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN151226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-06/MN/page-1.png",
+            "src": "images/results/2026-12-15/MN/page-1.png",
             "width": 1204,
             "height": 1681
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "82J",
-          "number": "43628"
+          "series": "57D",
+          "number": "41472"
         },
-        "updatedAt": "2026-12-06T16:33:49.233Z"
+        "updatedAt": "2026-12-15T10:17:24.868Z"
       }
     },
     {
@@ -81,5 +81,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T03:59:27.504Z"
+  "updatedAt": "2026-12-15T10:17:15.758Z"
 }
