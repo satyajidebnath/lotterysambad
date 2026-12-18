@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "draw": "EN",
-        "filename": "EN171226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN171226.PDF",
+        "filename": "EN181226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN181226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-17/EN/page-1.png",
-            "width": 1219,
-            "height": 1667
+            "src": "images/results/2026-12-18/EN/page-1.png",
+            "width": 1204,
+            "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "44A",
-          "number": "98197"
+          "series": "35G",
+          "number": "81210"
         },
-        "updatedAt": "2026-12-17T15:20:25.179Z"
+        "updatedAt": "2026-12-18T15:16:03.085Z"
       }
     }
   ],
-  "updatedAt": "2026-12-18T14:19:42.497Z"
+  "updatedAt": "2026-12-18T15:15:59.902Z"
 }
