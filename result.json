@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "draw": "EN",
-        "filename": "EN181226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN181226.PDF",
+        "filename": "EN191226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN191226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-18/EN/page-1.png",
+            "src": "images/results/2026-12-19/EN/page-1.png",
             "width": 1204,
             "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "35G",
-          "number": "81210"
+          "series": "95H",
+          "number": "83026"
         },
-        "updatedAt": "2026-12-18T15:16:03.085Z"
+        "updatedAt": "2026-12-19T17:15:35.617Z"
       }
     }
   ],
-  "updatedAt": "2026-12-19T13:31:41.962Z"
+  "updatedAt": "2026-12-19T17:15:32.616Z"
 }
