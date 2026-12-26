@@ -7,25 +7,25 @@
       "label": "Morning",
       "drawTime": "13:00",
       "downloadTime": "13:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "draw": "MN",
-        "filename": "MN251226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN251226.PDF",
+        "filename": "MN261226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN261226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-25/MN/page-1.png",
-            "width": 1219,
-            "height": 1660
+            "src": "images/results/2026-12-26/MN/page-1.png",
+            "width": 1204,
+            "height": 1681
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "73B",
-          "number": "95136"
+          "series": "87A",
+          "number": "38338"
         },
-        "updatedAt": "2026-12-25T15:07:04.797Z"
+        "updatedAt": "2026-12-26T14:25:27.253Z"
       }
     },
     {
@@ -33,25 +33,25 @@
       "label": "Evening",
       "drawTime": "18:00",
       "downloadTime": "18:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "draw": "DN",
-        "filename": "DN251226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN251226.PDF",
+        "filename": "DN261226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN261226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-25/DN/page-1.png",
+            "src": "images/results/2026-12-26/DN/page-1.png",
             "width": 1219,
             "height": 1651
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "92B",
-          "number": "26159"
+          "series": "91B",
+          "number": "75883"
         },
-        "updatedAt": "2026-12-25T15:07:06.917Z"
+        "updatedAt": "2026-12-26T14:25:29.504Z"
       }
     },
     {
@@ -81,5 +81,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T18:57:34.697Z"
+  "updatedAt": "2026-12-26T14:25:19.014Z"
 }
