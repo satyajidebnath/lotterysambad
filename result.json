@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "draw": "EN",
-        "filename": "EN251226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN251226.PDF",
+        "filename": "EN261226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN261226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-25/EN/page-1.png",
+            "src": "images/results/2026-12-26/EN/page-1.png",
             "width": 1204,
             "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "56D",
-          "number": "15826"
+          "series": "56E",
+          "number": "42401"
         },
-        "updatedAt": "2026-12-25T15:07:09.056Z"
+        "updatedAt": "2026-12-26T15:12:50.892Z"
       }
     }
   ],
-  "updatedAt": "2026-12-26T14:25:19.014Z"
+  "updatedAt": "2026-12-26T15:12:42.592Z"
 }
