@@ -7,25 +7,25 @@
       "label": "Morning",
       "drawTime": "13:00",
       "downloadTime": "13:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "draw": "MN",
-        "filename": "MN281226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN281226.PDF",
+        "filename": "MN291226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN291226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-28/MN/page-1.png",
+            "src": "images/results/2026-12-29/MN/page-1.png",
             "width": 1204,
             "height": 1681
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "88G",
-          "number": "50456"
+          "series": "55J",
+          "number": "88230"
         },
-        "updatedAt": "2026-12-28T18:07:04.278Z"
+        "updatedAt": "2026-12-29T15:56:32.079Z"
       }
     },
     {
@@ -33,25 +33,25 @@
       "label": "Evening",
       "drawTime": "18:00",
       "downloadTime": "18:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "draw": "DN",
-        "filename": "DN281226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN281226.PDF",
+        "filename": "DN291226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN291226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-28/DN/page-1.png",
+            "src": "images/results/2026-12-29/DN/page-1.png",
             "width": 1219,
             "height": 1691
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "87A",
-          "number": "28303"
+          "series": "87H",
+          "number": "45672"
         },
-        "updatedAt": "2026-12-28T18:07:06.343Z"
+        "updatedAt": "2026-12-29T15:56:34.371Z"
       }
     },
     {
@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "draw": "EN",
-        "filename": "EN281226.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN281226.PDF",
+        "filename": "EN291226.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN291226.PDF",
         "pages": [
           {
-            "src": "images/results/2026-12-28/EN/page-1.png",
+            "src": "images/results/2026-12-29/EN/page-1.png",
             "width": 1204,
             "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "39D",
-          "number": "76856"
+          "series": "80E",
+          "number": "32133"
         },
-        "updatedAt": "2026-12-28T18:07:08.609Z"
+        "updatedAt": "2026-12-29T15:56:36.861Z"
       }
     }
   ],
-  "updatedAt": "2026-12-28T19:23:20.580Z"
+  "updatedAt": "2026-12-29T15:56:19.231Z"
 }
