@@ -7,25 +7,25 @@
       "label": "Morning",
       "drawTime": "13:00",
       "downloadTime": "13:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "draw": "MN",
-        "filename": "MN010127.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN010127.PDF",
+        "filename": "MN020127.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=MN020127.PDF",
         "pages": [
           {
-            "src": "images/results/2027-01-01/MN/page-1.png",
+            "src": "images/results/2027-01-02/MN/page-1.png",
             "width": 1204,
             "height": 1681
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "36A",
-          "number": "84056"
+          "series": "54D",
+          "number": "65658"
         },
-        "updatedAt": "2027-01-01T15:59:54.675Z"
+        "updatedAt": "2027-01-02T14:46:35.182Z"
       }
     },
     {
@@ -33,25 +33,25 @@
       "label": "Evening",
       "drawTime": "18:00",
       "downloadTime": "18:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "draw": "DN",
-        "filename": "DN010127.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN010127.PDF",
+        "filename": "DN020127.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=DN020127.PDF",
         "pages": [
           {
-            "src": "images/results/2027-01-01/DN/page-1.png",
+            "src": "images/results/2027-01-02/DN/page-1.png",
             "width": 1219,
-            "height": 1691
+            "height": 1651
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "86K",
-          "number": "27443"
+          "series": "99E",
+          "number": "53091"
         },
-        "updatedAt": "2027-01-01T15:59:56.473Z"
+        "updatedAt": "2027-01-02T14:46:37.455Z"
       }
     },
     {
@@ -59,27 +59,27 @@
       "label": "Night",
       "drawTime": "20:00",
       "downloadTime": "20:10",
-      "status": "scheduled",
+      "status": "ready",
       "result": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "draw": "EN",
-        "filename": "EN010127.PDF",
-        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN010127.PDF",
+        "filename": "EN020127.PDF",
+        "source": "https://www.lotterysambad.com/fetchtoday.php?filename=EN020127.PDF",
         "pages": [
           {
-            "src": "images/results/2027-01-01/EN/page-1.png",
+            "src": "images/results/2027-01-02/EN/page-1.png",
             "width": 1204,
             "height": 1687
           }
         ],
         "imageFormat": "trimmed-v1",
         "firstPrize": {
-          "series": "79C",
-          "number": "83782"
+          "series": "42L",
+          "number": "12492"
         },
-        "updatedAt": "2027-01-01T15:59:58.641Z"
+        "updatedAt": "2027-01-02T14:46:39.660Z"
       }
     }
   ],
-  "updatedAt": "2027-01-01T20:24:53.908Z"
+  "updatedAt": "2027-01-02T14:46:32.447Z"
 }
